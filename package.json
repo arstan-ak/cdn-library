@@ -21,7 +21,7 @@
   "homepage": "https://github.com/arstan-ak/cdn-library#readme",
   "dependencies": {
     "@mancho.devs/authorizer": "^2.12.8",
-    "node-fetch": "3.3.2",
+    "node-fetch": "^3.3.2",
     "typescript": "^5.9.3",
     "uuid": "13.0.0"
   }
